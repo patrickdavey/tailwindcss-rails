@@ -84,6 +84,7 @@ grep -q "accept_confirm { click_on \"Destroy this post\"" test/system/posts_test
 bin/rails tailwindcss:build[verbose]
 grep -q "py-2" app/assets/builds/tailwind.css
 
+grep -q "border-gray-200" app/assets/builds/tailwind.css
 # TEST: contents include application.css directives
 grep -q "#abc12399" app/assets/builds/tailwind.css
 

@@ -7,7 +7,9 @@
 
   <h1 class="font-bold text-4xl">Showing <%= human_name.downcase %></h1>
 
-  <%%= render @<%= singular_table_name %> %>
+  <article id="<%%= dom_id(<%= model_resource_name(prefix: "@") %>, :event_listing) %>" class="flex flex-col gap-4 rounded-xl border border-gray-200 bg-white p-6 transition-shadow duration-200 hover:shadow-md">
+  foo
+  </article>
 
   <%%= link_to "Edit this <%= human_name.downcase %>", <%= edit_helper(type: :path) %>, class: "w-full sm:w-auto text-center rounded-md px-3.5 py-2.5 bg-gray-100 hover:bg-gray-50 inline-block font-medium" %>
   <%%= link_to "Back to <%= human_name.pluralize.downcase %>", <%= index_helper %>_path, class: "w-full sm:w-auto text-center mt-2 sm:mt-0 sm:ml-2 rounded-md px-3.5 py-2.5 bg-gray-100 hover:bg-gray-50 inline-block font-medium" %>
